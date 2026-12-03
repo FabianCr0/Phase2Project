@@ -1,0 +1,156 @@
+/* Style for the vertical menu bar*/
+#verticalbar {
+    display: none;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    width: 200px;
+    height: 100%;
+    padding-top: 80px;
+    background-color: rgb(31, 28, 28);
+    border-right: 5px solid rgb(169, 36, 45);
+}
+
+/* Style for the active vertical menu bar*/
+#verticalbar a {
+    display: block;
+    padding: 12px 20px;
+    text-decoration: none;
+}
+
+/* Changes color whenerver you hover over a button inside the vertical menu bar*/
+#verticalbar a:hover {
+    background-color: rgb(169, 36, 45);
+}
+
+/* Style for the menu button */
+#menu {
+    position: fixed;
+    color: white;
+    background-color: rgb(169, 36, 45);
+    top: 15px;
+    left: 15px;
+    padding: 10px 16px;
+    border: 2px solid black;
+    font-size: 15px;
+    z-index: 10;
+}
+
+/* Style for the hyperlinks */
+a {
+    color: antiquewhite;
+    font-family: "Black Ops One", Arial, sans-serif;
+}
+
+/* Changes color of the hyperlinks when you hover over them */
+a:hover {
+    background-color: rgb(169, 36, 45);
+}
+
+/* Adjusts the way the main content of the webpage is display*/
+#content {
+    max-width: 1500px;
+    margin: auto;
+    padding-top: 80px;
+}
+
+/* Style for the jump to index menu */
+.index {
+    background-color: rgb(52, 47, 47);
+    padding: 15px 25px;
+    border-left: 5px solid rgb(169, 36, 45);
+}
+
+/* Defines how images are shown */
+.image {
+    width: 250px;
+    height: 200px;
+    margin: 0px 0px 10px 20px;
+    background-color: rgb(52, 47, 47);
+    border: 3px solid antiquewhite;
+    line-height: 200px;
+    float: right;
+}
+
+/* Defines how images in the Photos tab are shown */
+.photos .image {
+    float: none;
+    display: inline-block;
+    margin: 0px 20px 20px 0px;
+}
+
+/* Style for the body of the webpage */
+body {
+    background-color: rgb(31, 28, 28);
+    color: antiquewhite;
+    font-family: "Black Ops One", Arial, sans-serif;
+    font-size: 20px;
+}
+
+/* Style for the button that the user can open and close to get more information, used in the Albums page */
+details {
+    border-left: 5px solid rgb(169, 36, 45);
+    background-color:rgb(52, 47, 47) ;
+    padding: 10px 20px;
+    overflow: auto;
+    margin-bottom: 10px;
+}
+
+/* Shows a pointer whenever you hover over a summary in the albums page */
+summary {
+    cursor: pointer;
+}
+
+/* Changes the color of the summary whenever you hover over it */
+summary:hover {
+    color: rgb(169, 36, 45);
+}
+
+/* Style for header 1 */
+h1 {
+    font-size: 60px;
+    font-family: "Black Ops One", Arial, sans-serif;
+    color: rgb(169, 36, 45);
+    text-shadow: 5px 5px black;
+}
+
+/* Style for header 2 */
+h2 {
+    font-family: "Black Ops One", Arial, sans-serif;
+    border-bottom: 2px solid rgb(169, 36, 45);
+    text-shadow: 5px 5px black;
+}
+
+/* Style for tables */
+table {
+    width: 100%;
+    table-layout: fixed;
+    font-size: 18px;
+}
+
+/* Style for table headers */
+th {
+    font-size: 25px;
+    text-align: left;
+    text-shadow: 5px 5px black;
+}
+
+/* Style for table data */
+td {
+    border-bottom: 1px solid rgb(169, 36, 45);
+}
+
+/* Allows there to be a red border between each reference in the references page */
+#referenceborder {
+    border-bottom: 3px solid rgb(169, 36, 45);
+}
+
+/* automatically adjusts content to fit properly on the page wherever the info class is used */
+.info {
+    overflow: auto;
+}
+
+/* Makes it so back to top button has a smooth animation */
+html {
+    scroll-behavior: smooth;
+}
